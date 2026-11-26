@@ -1,0 +1,6 @@
+{
+  "name": "Medra Collection",
+  "description": "Luxury minimalist online clothing boutique for Medra Collection with curated storefront, shopping bag, and photo upload store manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
